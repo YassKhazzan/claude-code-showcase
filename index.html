@@ -221,7 +221,7 @@
       </div>
       <div class="step reveal">
         <h3>Packaged it</h3>
-        <p>Added a tiny nginx Dockerfile so the server knows exactly how to build and serve it.</p>
+        <p>Added a 20-line Node server and a Dockerfile, then fixed the first failed deploy by reading the error and running as a non-root user.</p>
       </div>
       <div class="step reveal">
         <h3>Pushed to GitHub</h3>
@@ -273,11 +273,12 @@
     ['<span class="t-dim">● Checking the workspace and GitHub sign-in…</span>', 0],
     ['  <span class="t-ok">✓</span> Logged in to github.com', 0],
     ['<span class="t-tool">● Write</span> index.html <span class="t-dim">(+312 lines)</span>', 0],
-    ['<span class="t-tool">● Write</span> Dockerfile <span class="t-dim">(+3 lines)</span>', 0],
+    ['<span class="t-tool">● Write</span> server.js, Dockerfile', 0],
     ['<span class="t-tool">● Bash</span> gh repo create claude-code-showcase --push', 0],
     ['  <span class="t-ok">✓</span> Pushed to main', 0],
     ['<span class="t-tool">● livehq · create_app</span>', 0],
     ['  <span class="t-dim">building… deploying… health check /</span>', 0],
+    ['  <span class="t-dim">✗ exited at startup — switching to a non-root server, redeploying…</span>', 0],
     ['  <span class="t-ok">✓</span> Live — you are looking at it.', 0],
   ];
   const term = document.getElementById('term');
